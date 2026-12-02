@@ -1,0 +1,6 @@
+{
+  "name": "Iron Dojo — 2.5D Arcade Fighter",
+  "description": "2.5D arcade fighting game built with Three.js featuring articulated 3D fighters on a locked 2D combat plane, 3-hit combos, uppercut launchers, CPU AI, and dual keyboard + USB gamepad controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
